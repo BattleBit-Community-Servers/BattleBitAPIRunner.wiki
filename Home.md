@@ -1,4 +1,4 @@
-game servers using modular components, similar to popular modding tools like uMod.
+Welcome to the **BattleBit API Runner** repository! This project aims to provide a powerful and user-friendly way for server hosts and developers to customize and enhance their **BattleBit Remastered** game servers using modular components, similar to popular modding tools like uMod.
 
 Check out the [Hosting Guide](https://github.com/RainOrigami/BattleBitAPIRunner/wiki/Hosting-Guide) or [Module Creation Guide](https://github.com/RainOrigami/BattleBitAPIRunner/wiki/Module-Creation-Guide).
 
