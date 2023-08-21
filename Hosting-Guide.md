@@ -4,6 +4,8 @@ Before diving into hosting your modules with the **BattleBit API Runner**, it's 
 
 Remember, running public servers comes with its own set of considerations and ensuring the security of your **BattleBit** community server is completely up to you! Make sure you're well-informed about these aspects and are prepared to handle them. This is not specific to the **BattleBit API Runner** but to hosting public servers in general. This guide concentrates on the specific steps related to the **BattleBit API Runner** application itself.
 
+# Initial setup
+
 1.  Download the latest release of the **BattleBit API Runner** from the [Releases](https://github.com/RainOrigami/BattleBitAPIRunner/releases) page of this repository.
     
 2.  Extract the contents of the downloaded release to a directory of your choice.
@@ -31,7 +33,9 @@ Remember, running public servers comes with its own set of considerations and en
 4. Run the program by executing `BattleBitAPIRunner.exe` on Windows or `dotnet BattleBitAPIRunner.dll` on Linux.
 
 This will set up the community server API listener, allowing your **BattleBit Remastered** server to connect for customization. During this step, ensure that the server correctly connects to the API. If not, adjust your configuration settings in `appsettings.json` accordingly.
-    
+
+# Installing modules
+
 5.  Copy your module files (written in C# with a `.cs` extension) into the `modules` directory.
     
 6.  If your modules have binary dependencies, copy these DLL files into the `dependencies` directory.
