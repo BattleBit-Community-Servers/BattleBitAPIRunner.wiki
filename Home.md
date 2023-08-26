@@ -32,11 +32,11 @@ To get started with the **BattleBit API Runner**, watch the [hosting](https://ww
 
 1. Download the latest release from the [Releases](https://github.com/RainOrigami/BattleBitAPIRunner/releases) page of this repository.
 2. Extract and run the program (`BattleBitAPIRunner.exe` on Windows or `dotnet BattleBitAPIRunner.dll` on Linux) to set up the community server API listener. This is where your **BattleBit Remastered** server can connect to for customization.
-3. Explore existing modules in the [Modules Repository](TODO) and integrate them into your server.
-4. Start creating your own modules in C# (.cs) files. Check out the [Module Creation Guide](TODO) for helpful tips and guidelines.
+3. Explore existing modules in the [Modules Repository](https://discord.gg/FTkj9xUvHh) and integrate them into your server.
+4. Start creating your own modules in C# (.cs) files. Check out the [Module Creation Guide](Module-Creation-Guide) for helpful tips and guidelines.
 5. Share your modules and experiences with the community to help expand the customization options for all players.
-6. Check out the [documentation](TODO) for more information on hosting or developing with the **BattleBit API Runner**.
+6. Check out the [documentation](https://github.com/BattleBit-Community-Servers/BattleBitAPIRunner#readme) for more information on hosting or developing with the **BattleBit API Runner**.
 
 ## Join the Community
 
-We're excited to see the **BattleBit API Runner** community grow. Join us on [Discord](TODO) to connect with other server hosts, developers, and gamers. Share your creations, ask questions, and collaborate on making **BattleBit Remastered** an even more engaging experience!
+We're excited to see the **BattleBit API Runner** community grow. Join us on [Discord](https://discord.gg/FTkj9xUvHh) to connect with other server hosts, developers, and gamers. Share your creations, ask questions, and collaborate on making **BattleBit Remastered** an even more engaging experience!
