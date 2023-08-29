@@ -15,7 +15,7 @@ Remember, running public servers comes with its own set of considerations and en
 {
   "IP": "127.0.0.1",
   "Port": 29595,
-  "ModulePath": "./modules",
+  "ModulesPath": "./modules",
   "Modules": [ "C:\\path\\to\\specific\\ModuleFile.cs" ],
   "DependencyPath": "./dependencies",
   "ConfigurationPath": "./configurations"
@@ -23,7 +23,7 @@ Remember, running public servers comes with its own set of considerations and en
 ```
 -   **IP\***: (\*Required) Listening IP
 -   **Port\***: (\*Required) Listening port
--   **ModulePath**: (Optional) Path to the folder containing all modules (will be created if not exist), default value is `./modules`
+-   **ModulesPath**: (Optional) Path to the folder containing all modules (will be created if not exist), default value is `./modules`
 -   **Modules**: (Optional) An array of individual module file paths, default value is `[]`, useful for development
 -   **DependencyPath**: (Optional) Path to the folder containing all binary (dll) dependencies (will be created if not exist), default value is `./dependencies`
 -   **ConfigurationPath**: (Optional) Path to the folder containing all module and per-server module configuration files (will be created if not exist), default value is `./configurations`
