@@ -40,7 +40,7 @@ This will set up the community server API listener, allowing your **BattleBit Re
     
 6.  If your modules have binary dependencies, copy these DLL files into the `dependencies` directory.
 
-**IMPORTANT!** Within the [Modules Repository](https://discord.gg/FTkj9xUvHh), every module undergoes thorough evaluation by skilled programmers to ensure their compliance. This process verifies that these modules are not malicious. Similarly, links to external binary dependencies are scrutinized. Please avoid blindly trusting any module or binary dependency. It's advised to review modules to ensure their reliability. Exercise caution when using modules or binary dependencies from unverified sources. Your safety matters!
+**IMPORTANT!** Within the [Modules Repository](https://modules.battlebit.community), every module undergoes thorough evaluation by skilled programmers to ensure their compliance. This process verifies that these modules are not malicious. Similarly, links to external binary dependencies are scrutinized. Please avoid blindly trusting any module or binary dependency. It's advised to review modules to ensure their reliability. Exercise caution when using modules or binary dependencies from unverified sources. Your safety matters!
     
 7.  Ensure that all required dependencies for your modules are provided and met. Additionally, provide any optional dependencies you intend to use.
     
