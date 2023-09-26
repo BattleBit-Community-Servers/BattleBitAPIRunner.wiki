@@ -181,4 +181,4 @@ To debug your module, attach your debugger to the **BattleBitAPIRunner** process
 
 ## 9. Share Your Contribution
 
-We encourage you to share your hosted modules with the community in the [Modules Repository](https://discord.gg/FTkj9xUvHh). This way, other server hosters and developers can benefit from your creativity and effort. Feel free to join our [Discord](https://discord.gg/FTkj9xUvHh) to connect with other enthusiasts and share your creations!
+We encourage you to share your hosted modules with the community in the [Modules Repository](https://modules.battlebit.community). This way, other server hosters and developers can benefit from your creativity and effort. Feel free to join our [Discord](https://discord.gg/FTkj9xUvHh) to connect with other enthusiasts and share your creations!
