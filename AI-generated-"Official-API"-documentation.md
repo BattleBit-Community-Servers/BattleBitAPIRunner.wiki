@@ -147,49 +147,5 @@ Connection and Disposal Methods
 void CloseConnection(string additionInfo = ""): Closes the connection with additional information.  
 void Dispose(): Disposes the server resources.  
 override string ToString(): Returns a string representation of the server.  
-Internal Static Methods  
-internal static void SetInstance(GameServer<TPlayer> server, Internal @internal): Sets the internal instance of the server.  
-Internal Class: Internal  
-Handles the internal state and operations of the server, including player management, settings, and communication.  
-## Internal Variables  
-ulong ServerHash: Unique server hash.  
-bool IsConnected: Connection status.  
-bool HasActiveConnectionSession: Active connection session status.  
-IPAddress GameIP: Server IP address.  
-int GamePort: Server port.  
-TcpClient Socket: TCP client socket.  
-Func<GameServer<TPlayer>, Internal, Common.Serialization.Stream, Task> mExecutionFunc: Execution function.  
-Func<ulong, Player<TPlayer>.Internal> mGetInternals: Player internal getter function.  
-bool IsPasswordProtected: Password protection status.  
-string ServerName: Server name.  
-string Gamemode: Game mode.  
-string Map: Map name.  
-MapSize MapSize: Map size.  
-MapDayNight DayNight: Day/night status.  
-int CurrentPlayerCount: Current player count.  
-int InQueuePlayerCount: In queue player count.  
-int MaxPlayerCount: Maximum player count.  
-string LoadingScreenText: Loading screen text.  
-string ServerRulesText: Server rules text.  
-uint RoundIndex: Round index.  
-long SessionID: Session ID.  
-ServerSettings<TPlayer> ServerSettings: Server settings.  
-MapRotation<TPlayer> MapRotation: Map rotation.  
-GamemodeRotation<TPlayer> GamemodeRotation: Game mode rotation.  
-RoundSettings<TPlayer> RoundSettings: Round settings.  
-string TerminationReason: Termination reason.  
-bool ReconnectFlag: Reconnect flag.  
-Squad<TPlayer>.Internal[] TeamASquadInternals: Team A squad internals.  
-Squad<TPlayer>.Internal[] TeamBSquadInternals: Team B squad internals.  
-Squad<TPlayer>[] TeamASquads: Team A squads.  
-Squad<TPlayer>[] TeamBSquads: Team B squads.  
-ItemPooling<Player<TPlayer>> PlayerPool: Player pool.  
-## Internal Methods  
-void Set: Sets the internal state of the server.  
-void AddPlayer(Player<TPlayer> player): Adds a player.  
-void RemovePlayer<TPlayer>(TPlayer player): Removes a player.  
-bool TryGetPlayer(ulong steamID, out Player<TPlayer> result): Tries to get a player by Steam ID.  
-Squad<TPlayer>.Internal GetSquadInternal(Team team, Squads squad): Gets the internal squad representation.  
-Squad<TPlayer>.Internal GetSquadInternal(Squad<TPlayer> squad): Gets the internal squad representation.  
 
 This documentation provides a detailed overview of the GameServer<TPlayer> class, its properties, methods, and internal workings. This should help in understanding and utilizing the class effectively in your .NET 6 application.
