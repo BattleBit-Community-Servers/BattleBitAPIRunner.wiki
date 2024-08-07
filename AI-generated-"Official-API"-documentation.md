@@ -143,7 +143,7 @@ virtual async Task OnSessionChanged(long oldSessionID, long newSessionID): Invok
 ### Squad Methods  
 IEnumerable<TPlayer> IterateMembersOf(Squad<TPlayer> squad): Enumerates members of a squad.  
 Squad<TPlayer> GetSquad(Team team, Squads name): Gets a squad by team and name.  
-Connection and Disposal Methods  
+### Connection and Disposal Methods  
 void CloseConnection(string additionInfo = ""): Closes the connection with additional information.  
 void Dispose(): Disposes the server resources.  
 override string ToString(): Returns a string representation of the server.  
