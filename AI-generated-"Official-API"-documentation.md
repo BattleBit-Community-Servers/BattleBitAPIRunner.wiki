@@ -33,8 +33,8 @@ Player and Squad Properties
 IEnumerable<Squad<TPlayer>> TeamASquads: Collection of squads for Team A.  
 IEnumerable<Squad<TPlayer>> TeamBSquads: Collection of squads for Team B.  
 IEnumerable<Squad<TPlayer>> AllSquads: Collection of all squads.  
-Public Methods  
-Server Control Methods  
+## Public Methods  
+### Server Control Methods  
 void WriteToSocket(Common.Serialization.Stream pck): Writes a packet to the server socket.  
 void ExecuteCommand(string cmd): Executes a command on the server.  
 void SetNewPassword(string newPassword): Sets a new password for the server.  
